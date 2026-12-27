@@ -17,7 +17,7 @@ services:
       dockerfile: ./misc/docker/Dockerfile
     container_name: ninedoc
     restart: unless-stopped  
-    image: reg.cadoles.com/envole/ninedoc
+    image: registry.terium.org/nine/ninedoc
     depends_on: 
       - mariadb
     ports:

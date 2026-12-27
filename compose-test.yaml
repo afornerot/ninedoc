@@ -15,7 +15,7 @@ services:
     build:
       context: .
       dockerfile: ./misc/docker/Dockerfile
-    image: reg.cadoles.com/envole/ninedoc:migration-test
+    image: registry.terium.org/nine/ninedoc:migration-test
     container_name: ninedoc-test
     restart: unless-stopped
     depends_on:
